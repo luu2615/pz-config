@@ -791,7 +791,7 @@ SandboxVars = {
         -- 4 = Random
         Speed = 4,
         -- If Random Speed is enabled, this controls what percentage of zombies are Sprinters. Check the "Advanced" box below to use a custom percentage. Min: 0 Max: 100 Default: 0
-        SprinterPercentage = 15,
+        SprinterPercentage = 10,
         -- The damage zombies inflict per attack. Default = Normal
         -- 1 = Superhuman
         -- 2 = Normal
@@ -834,7 +834,7 @@ SandboxVars = {
         -- 4 = Random
         Cognition = 4,
         -- Min: 0 Max: 100 Default: 0
-        DoorOpeningPercentage = 10,
+        DoorOpeningPercentage = 5,
         -- How often zombies can crawl under parked vehicles. Default = Often
         -- 1 = Crawlers Only
         -- 2 = Extremely Rare
@@ -1174,7 +1174,7 @@ SandboxVars = {
         Perf_Mode = 2,
         -- Scales the number of NPCs in naturally appearing groups. At 100, groups keep their original sizes. Faction size limits still apply.
         -- Default 125. Min: 50 Max: 200 Default: 125
-        Population_PartyPercent = 200,
+        Population_PartyPercent = 150,
         -- Squads advance together on a target that is pinned down or reloading. Off: they hold their positions.
         -- Default on.
         Combat_SquadPush = true,
@@ -1182,7 +1182,7 @@ SandboxVars = {
         -- Default Faction roster (1). Default = Faction roster (default)
         -- 1 = Faction roster (default)
         -- 2 = Fixed percent of NPCs carry a gun
-        Loadouts_GunMode = 2,
+        Loadouts_GunMode = 1,
         -- Used only with Fixed percent: 10 means one built-in NPC in ten carries a gun, 100 means all do, even ones their faction leaves unarmed. Stays the same after a reload.
         -- Default 100. Min: 0 Max: 100 Default: 100
         Loadouts_GunPercent = 100,
@@ -1409,7 +1409,7 @@ SandboxVars = {
         Car_LifeEnabled = false,
         -- Base chance per attempt to force a door or smash a window. Skilled squad members raise it. Forcing is quiet and slow, smashing is loud and fast. 0 means locked cars stay locked.
         -- Default 60. Min: 0 Max: 100 Default: 60
-        Car_BreakInChance = 60,
+        Car_BreakInChance = 50,
         -- Base chance per attempt, raised by mechanic, burglar and engineer squad members. A failed attempt can burn out the wiring. 0 means squads only take cars they have keys for.
         -- Default 35. Min: 0 Max: 100 Default: 35
         Car_HotwireChance = 35,
@@ -1630,7 +1630,7 @@ SandboxVars = {
         -- 3 = All firearms
         Combat_BulletPenetration = 2,
         -- How often an NPC that could shoot a zombie does so. Gunfire draws more zombies, so lowering this makes NPCs walk around zombies, use melee on a lone one, and keep their guns for NPCs and players. They still shoot when cornered, hurt, defending a hurt player, on a horde that blocks the way, or on duty as military or police. 0 means never unless cornered. 100 is the old behaviour. Default 70. A stored 50 from an older save still acts as 70 in the first 14 days. Min: 0 Max: 100 Default: 70
-        Combat_GunsVsZombiesPercent = 70,
+        Combat_GunsVsZombiesPercent = 50,
         -- An NPC holds fire when more than this many zombies are within 25 tiles, unless it is cornered, hurt or defending a hurt player. 0 turns the check off. Default 24 (a stored 8, the old default, counts as 24). Min: 0 Max: 40 Default: 24
         Combat_GunNoiseZombies = 24,
         -- A group of at least this many zombies within 12 tiles that blocks an NPC's route may be shot at, if it is not too loud (see the noise limit). Default 5. Min: 2 Max: 30 Default: 5
@@ -1639,7 +1639,7 @@ SandboxVars = {
         -- Default 100. Min: 0 Max: 100 Default: 100
         Loot_NpcAmmoPercent = 50,
         -- Scales how far zombies and others hear NPC gunfire. At 50, a shot carries half as far. Players and NPCs hear the same reduced range. Lower it on busy servers where NPC shooting pulls hordes across the map. Default 100. Min: 10 Max: 100 Default: 100
-        Combat_NpcShotNoisePercent = 100,
+        Combat_NpcShotNoisePercent = 80,
         -- Scales later weapon, ammunition and armour progression for new groups after day 13. The early worn-weapon curve stays unchanged. Set 0 to disable this progression.
         -- Default 100. Min: 0 Max: 200 Default: 100
         Late_WeaponScalePercent = 100,
@@ -1648,7 +1648,7 @@ SandboxVars = {
         Loot_NpcDropPercent = 50,
         -- Wear added to gear and ammo on death. 0 adds no wear; 100 is full. Fixed NPC weapon conditions take priority. Guns can still drop broken: set Dropped weapon condition for working guns.
         -- Default 100. Min: 0 Max: 100 Default: 100
-        Loot_NpcWearPercent = 100,
+        Loot_NpcWearPercent = 50,
         -- Per NPC profile uses each NPC's own chance times the NPC loot percent. Another choice sets one chance for all weapons and ignores that percent; needs NPC weapon drops.
         -- Default Per NPC profile (1). Default = Per NPC profile
         -- 1 = Per NPC profile
@@ -1660,7 +1660,7 @@ SandboxVars = {
         -- 7 = Very high (50-70%)
         -- 8 = Almost always (70-99%)
         -- 9 = Always (100%)
-        Drops_WeaponChance = 3,
+        Drops_WeaponChance = 4,
         -- Job-uniform crews, stranded commuters and lone nurses belong to the first days. From this day they spawn less and less. NPCs already in the world stay.
         -- Default 10. Min: 0 Max: 365 Default: 10
         Funnel_StarterFadeDay = 10,
@@ -3608,7 +3608,7 @@ SandboxVars = {
         MaximumSpawnDistance = 100,
         DebugLogging = false,
         -- Rolls each Horde Night zombie independently. Zero forces no sprinters; 100 forces every Horde Night zombie to sprint. Vanilla zombies are unchanged. Min: 0 Max: 100 Default: 100
-        SprinterPercentage = 75,
+        SprinterPercentage = 50,
         -- Creates one shared military combat resupply after a targeted group survives a Horde Night.
         SupplyDropsEnabled = true,
         -- Min: 10 Max: 500 Default: 100
