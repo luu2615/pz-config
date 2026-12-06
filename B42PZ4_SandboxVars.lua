@@ -150,7 +150,7 @@ SandboxVars = {
     -- Weapons that are not tools in other categories. Min: 0.00 Max: 4.00 Default: 0.60
     WeaponLootNew = 0.1,
     -- Also includes weapon attachments. Min: 0.00 Max: 4.00 Default: 1.20
-    RangedWeaponLootNew = 0.2,
+    RangedWeaponLootNew = 0.3,
     -- Loose ammo, boxes and magazines. Min: 0.00 Max: 4.00 Default: 0.60
     AmmoLootNew = 0.6,
     -- Vehicle parts and the tools needed to install them. Min: 0.00 Max: 4.00 Default: 0.60
@@ -791,7 +791,7 @@ SandboxVars = {
         -- 4 = Random
         Speed = 4,
         -- If Random Speed is enabled, this controls what percentage of zombies are Sprinters. Check the "Advanced" box below to use a custom percentage. Min: 0 Max: 100 Default: 0
-        SprinterPercentage = 10,
+        SprinterPercentage = 15,
         -- The damage zombies inflict per attack. Default = Normal
         -- 1 = Superhuman
         -- 2 = Normal
@@ -1165,7 +1165,7 @@ SandboxVars = {
         -- 2 = Medium
         -- 3 = High
         -- 4 = Very high (heavy, may lag)
-        Preset_Population = 2,
+        Preset_Population = 3,
         -- One switch for a slower PC. Lighter keeps every feature and trims the background work: fewer NPC cars and car spawns, new travelling crews stop at 24 living NPCs, at most 6 outposts with a roll every 40 minutes or more, less ambient chatter, phones at Low and a performance level of at least Medium. Performance goes further: fewer cars still, crews stop at 16 NPCs, 4 outposts, a roll every 60 minutes or more, one chatter at a time and a performance level of at least Low, which also wins over a pinned level. It only lowers your values, never raises them, and never writes your saved options: back on Off everything reads as you set it. Works in a running game
         -- Default Off (1) Default = Off
         -- 1 = Off
@@ -1406,7 +1406,7 @@ SandboxVars = {
         Move_EvadeVehicles = true,
         -- Squads that notice an abandoned car may break in or hot-wire it, check fuel, drive to a destination and leave it when the situation says so. Off: NPCs never take cars on their own.
         -- Default off.
-        Car_LifeEnabled = false,
+        Car_LifeEnabled = true,
         -- Base chance per attempt to force a door or smash a window. Skilled squad members raise it. Forcing is quiet and slow, smashing is loud and fast. 0 means locked cars stay locked.
         -- Default 60. Min: 0 Max: 100 Default: 60
         Car_BreakInChance = 50,
@@ -1660,7 +1660,7 @@ SandboxVars = {
         -- 7 = Very high (50-70%)
         -- 8 = Almost always (70-99%)
         -- 9 = Always (100%)
-        Drops_WeaponChance = 4,
+        Drops_WeaponChance = 1,
         -- Job-uniform crews, stranded commuters and lone nurses belong to the first days. From this day they spawn less and less. NPCs already in the world stay.
         -- Default 10. Min: 0 Max: 365 Default: 10
         Funnel_StarterFadeDay = 10,
@@ -1693,7 +1693,7 @@ SandboxVars = {
         Funnel_Enabled = true,
         -- Moves faction progression ahead or back. At +30, a new world uses day-30 factions and gear; -10 delays progression by 10 days.
         -- Default 0. Min: -3650 Max: 3650 Default: 0
-        Funnel_DayOffset = 0,
+        Funnel_DayOffset = 30,
         -- Limits lone survivors and survivor pairs to this many NPCs, even if group-size settings would make their party larger.
         -- Default 2. Min: 1 Max: 2 Default: 2
         Funnel_LoneSurvivorMax = 2,
@@ -1703,7 +1703,7 @@ SandboxVars = {
         -- 2 = Rare
         -- 3 = Uncommon
         -- 4 = Common
-        Population_PopulateOnStart = 3,
+        Population_PopulateOnStart = 2,
         -- Adds small local groups, such as a family or rescue crew, when a new character starts in town. Reloading or rejoining does not add more.
         -- Default on.
         TownWelcome_Enabled = true,
@@ -3029,7 +3029,7 @@ SandboxVars = {
         Raid_MinDay = 21,
         -- Sets the minimum time between automatic full-scale raids. For example, 14 requires at least two game weeks between raids.
         -- Default 14. Min: 0.25 Max: 60.00 Default: 14.00
-        Raid_CooldownDays = 14.0,
+        Raid_CooldownDays = 4.0,
         -- Sets the number of attacking waves in a raid. The total attacker limit still applies, so extra waves do not bypass that limit.
         -- Default 4. Min: 1 Max: 10 Default: 4
         Raid_Waves = 4,
@@ -3464,7 +3464,7 @@ SandboxVars = {
         -- Master switch for all Clean Sleep fatigue-recovery multipliers. This affects fatigue only; it does not accelerate healing, hunger, thirst, sickness, or world time.
         AcceleratedRecovery = true,
         -- Base multiplier applied to both Solo Naps and Group Sleep. It multiplies with the selected sleep type: General 2x and Solo 3x produce 6x Solo recovery. Min: 1.00 Max: 10.00 Default: 1.00
-        GeneralRecoveryMultiplier = 1.0,
+        GeneralRecoveryMultiplier = 5.0,
         -- Prevents recovery multipliers from stacking with normal sleep fast-forward. Recommended for balanced multiplayer games.
         OnlyBoostAtNormalSpeed = true,
         -- Lets players choose to end a Solo Nap automatically when their fatigue reaches zero. Group sleepers always keep their shared wake time.
@@ -3595,7 +3595,7 @@ SandboxVars = {
         -- Directional selects one persistent approach direction per Horde Night. Surround preserves the original 360-degree spawning. Default = Directional
         -- 1 = Directional
         -- 2 = Surround
-        HordeApproachMode = 1,
+        HordeApproachMode = 2,
         -- Total width in degrees of the directional Horde spawn arc. Min: 30 Max: 180 Default: 90
         HordeSpawnArcWidth = 90,
         -- Min: 1 Max: 250 Default: 20
@@ -3608,7 +3608,7 @@ SandboxVars = {
         MaximumSpawnDistance = 100,
         DebugLogging = false,
         -- Rolls each Horde Night zombie independently. Zero forces no sprinters; 100 forces every Horde Night zombie to sprint. Vanilla zombies are unchanged. Min: 0 Max: 100 Default: 100
-        SprinterPercentage = 50,
+        SprinterPercentage = 70,
         -- Creates one shared military combat resupply after a targeted group survives a Horde Night.
         SupplyDropsEnabled = true,
         -- Min: 10 Max: 500 Default: 100
@@ -3912,7 +3912,7 @@ SandboxVars = {
         GordaniteEffectiveness = 100,
         -- A percent value representing how strong the scaling in damage for Martial Artist is.
         -- Setting this to 50% would halve all damage. Min: 25 Max: 1000 Default: 100
-        MartialScaling = 100,
+        MartialScaling = 50,
         -- If this is enabled, knocking down zombies with Battering Ram trait will damage them if you have Martial Artist trait.
         BatteringRamMartialCombo = true,
         -- The percent chance that a player with the Evasive trait will dodge an attack.
@@ -3950,7 +3950,7 @@ SandboxVars = {
         IncomprehensiveChance = 10,
         -- A percent value representing the chance that a player with the Vagabond trait will find extra food in a garbage bin.
         -- Setting this to 100% would make every trash bin contain extra food. Min: 1 Max: 100 Default: 33
-        VagabondChance = 20,
+        VagabondChance = 15,
         -- How many extra food items is a player with the Vagabond trait guaranteed to find in a garbage bin?
         -- By default, a random value between 0 and 2 is selected. This value adds to that range.
         -- (eg; roll a random number between 0 and 2 and then add x, where x is this value.) Min: 0 Max: 10 Default: 1
@@ -4008,7 +4008,7 @@ SandboxVars = {
         -- Players who take the alcoholic trait can never die from alcohol poisoning, but will still suffer periodic withdrawal.
         NonlethalAlcoholic = false,
         -- After how much days should Second Wind recharge? Min: 1 Max: 30 Default: 14
-        SecondWindCooldown = 14,
+        SecondWindCooldown = 7,
         -- How much extra endurance should hardy give? Min: 5 Max: 50 Default: 25
         HardyEndurance = 25,
         -- Minimum days that a Super Immune character takes to heal the sickness. Min: 5 Max: 60 Default: 10
@@ -4027,7 +4027,7 @@ SandboxVars = {
         -- Setting this value to 100 will make every zombie attack infectious. Min: 0 Max: 100 Default: 25
         ImmunoChance = 25,
         -- If true, Prowess: Guns will have a chance to not consume ammo. Not exactly lore-wise friendly, but fun.
-        ProwessGunsAmmoRestore = true,
+        ProwessGunsAmmoRestore = false,
         -- If you run both More Traits and Expended Traits, they both have perks that update carry weight.
         -- If this is checked on, Hoarder (from Expended Traits) and carry weight from this mod (Pack Mule/Mouse) will stack. Which means that whatever carry weight you get with Pack Mule/Pack Mouse will be multiplied by 1.25.
         -- If this is checked off, and you have both perks (Hoarder and Pack Mule/Mouse) either Hoarder or Pack Mouse/Mule will run its code first meaing I honestly don't know if your max weight will be calculated by Hoarder code or Pack Mule code
@@ -4143,7 +4143,7 @@ SandboxVars = {
         -- If unchecked, this trait cannot be chosen when creating a character.
         antique = true,
         -- If unchecked, this trait cannot be chosen when creating a character.
-        fast = true,
+        fast = false,
         -- If unchecked, this trait cannot be chosen when creating a character.
         gordanite = true,
         -- If unchecked, this trait cannot be chosen when creating a character.
@@ -4314,7 +4314,7 @@ SandboxVars = {
         -- 1 = Off (like the base game)
         -- 2 = On, until the channel goes off the air
         -- 3 = On, forever
-        MusicVideoNonstop = 1,
+        MusicVideoNonstop = 3,
     },
     ReturnMagToContainer = {
         -- On: Magazines and bullets come out of your containers for a reload, and go back afterwards, instantly. Off: Both happen at the game's normal transfer speed. Running, shooting or cancelling can interrupt a transfer back and leave items in your main inventory.
@@ -5279,19 +5279,19 @@ SandboxVars = {
         -- Min: 0.90 Max: 0.99 Default: 0.99
         BagRunSpeedModifier = 0.99,
         -- Min: 50.00 Max: 99.00 Default: 99.00
-        BagWeightReduction = 99.0,
+        BagWeightReduction = 95.0,
         -- <RGB:0,1,0>How often legendary backpacks appear in houses and shops. Each color appears in places that fit it.
         -- 0 = never, 1 = extremely rare, 5 = default, 10 = 3 times the default. Min: 0 Max: 10 Default: 5
-        BackpackCommon = 1,
+        BackpackCommon = 0,
         -- <RGB:0,1,0>How often legendary backpacks appear in police stations, military sites, fire stations, antique stores and survivor houses.
         -- 0 = never, 1 = extremely rare, 5 = default, 10 = 3 times the default. Min: 0 Max: 10 Default: 5
-        BackpackRare = 5,
+        BackpackRare = 1,
         -- <RGB:0,1,0>How often zombies carry a legendary backpack.
         -- 0 = never, 1 = extremely rare, 5 = default, 10 = 3 times the default. Min: 0 Max: 10 Default: 5
-        BackpackZombies = 5,
+        BackpackZombies = 0,
         -- <RGB:0,1,0>How often the magazine that teaches the recipes appears (bookshelves, magazine racks, survivor houses, zombies...).
         -- 0 = never, 1 = extremely rare, 5 = default, 10 = 3 times the default. Min: 0 Max: 10 Default: 5
-        Magazine = 5,
+        Magazine = 0,
         -- Start with a Legendary Backpack (Grey) in your inventory.
         StartWithLBGrey = false,
     },
@@ -5301,13 +5301,13 @@ SandboxVars = {
         -- Min: 0.90 Max: 0.99 Default: 0.99
         BagRunSpeedModifier = 0.99,
         -- Min: 50.00 Max: 99.00 Default: 99.00
-        BagWeightReduction = 99.0,
+        BagWeightReduction = 95.0,
         -- <RGB:0,1,0>How often legendary duffel bags appear in houses and shops. Each color appears in places that fit it.
         -- 0 = never, 1 = extremely rare, 5 = default, 10 = 3 times the default. Min: 0 Max: 10 Default: 5
         DuffelbagCommon = 0,
         -- <RGB:0,1,0>How often legendary duffel bags appear in police stations, military sites, fire stations, antique stores and survivor houses.
         -- 0 = never, 1 = extremely rare, 5 = default, 10 = 3 times the default. Min: 0 Max: 10 Default: 5
-        DuffelbagRare = 5,
+        DuffelbagRare = 1,
         -- <RGB:0,1,0>How often zombies carry a legendary duffel bag.
         -- 0 = never, 1 = extremely rare, 5 = default, 10 = 3 times the default. Min: 0 Max: 10 Default: 5
         DuffelbagZombies = 0,
@@ -5687,7 +5687,7 @@ SandboxVars = {
         -- <RGB:0,1,0>How much the opened case can hold. Range 15-50, default 50. Min: 15 Max: 50 Default: 50
         DaishoCaseCapacity = 50,
         -- <RGB:0,1,0>How much the opened case reduces the weight of what it holds. Range 50-99, default 99. Min: 50 Max: 99 Default: 99
-        DaishoCaseWeightReduction = 99,
+        DaishoCaseWeightReduction = 50,
         -- <RGB:0,1,0>If checked, the player will start the game with a legendary Katana (Black) and its sheath in their inventory.
         StartWithLK = false,
         -- <RGB:0,1,0>If checked, the player will start the game with a legendary Wakizashi (Black) and its sheath in their inventory.
@@ -7245,9 +7245,9 @@ SandboxVars = {
         -- Examples:
         -- Players will salvage 5 parts from 10/10 condition weapon with 0.5 multiplier
         -- Players will salvage roughly 3-4 parts from 10/10 condition weapon with 0.3 multiplier Min: 0.00 Max: 1.00 Default: 0.50
-        PartsMultiplier = 0.5,
+        PartsMultiplier = 0.3,
         -- Allows players to craft firearms from weapon parts after researching the weapon
         -- 
-        AllowWeaponCraft = true,
+        AllowWeaponCraft = false,
     },
 }
